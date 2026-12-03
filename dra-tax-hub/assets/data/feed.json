@@ -1,111 +1,111 @@
 {
- "diperbarui": "2026-12-02T01:11:19.091Z",
+ "diperbarui": "2026-12-03T06:13:34.012Z",
  "jumlah": 0,
  "sumber": [
   {
    "nama": "Google News · PMK & aturan pajak",
    "ok": true,
-   "jumlah": 61,
+   "jumlah": 59,
    "error": null,
-   "ms": 572
+   "ms": 530
   },
   {
    "nama": "Google News · Coretax",
    "ok": true,
-   "jumlah": 63,
+   "jumlah": 74,
    "error": null,
-   "ms": 522
+   "ms": 449
   },
   {
    "nama": "Google News · DJP",
    "ok": true,
-   "jumlah": 45,
+   "jumlah": 55,
    "error": null,
-   "ms": 480
+   "ms": 379
   },
   {
    "nama": "Google News · Insentif pajak",
    "ok": true,
-   "jumlah": 34,
+   "jumlah": 41,
    "error": null,
-   "ms": 399
+   "ms": 279
   },
   {
    "nama": "Google News · Windfall tax",
    "ok": true,
    "jumlah": 5,
    "error": null,
-   "ms": 331
+   "ms": 256
   },
   {
    "nama": "Google News · Pajak karbon",
    "ok": true,
-   "jumlah": 7,
+   "jumlah": 9,
    "error": null,
-   "ms": 306
+   "ms": 262
   },
   {
    "nama": "Google News · Pajak minimum global",
    "ok": true,
    "jumlah": 29,
    "error": null,
-   "ms": 369
+   "ms": 266
   },
   {
    "nama": "Google News · Transfer pricing",
    "ok": true,
-   "jumlah": 24,
+   "jumlah": 49,
    "error": null,
-   "ms": 397
+   "ms": 474
   },
   {
    "nama": "Google News · OECD tax (EN)",
    "ok": true,
    "jumlah": 7,
    "error": null,
-   "ms": 397
+   "ms": 254
   },
   {
    "nama": "DJP — pajak.go.id",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1605
+   "ms": 1479
   },
   {
    "nama": "DDTCNews",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 514
+   "ms": 805
   },
   {
    "nama": "Pajakku",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1863
+   "ms": 1739
   },
   {
    "nama": "MUC Consulting",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1276
+   "ms": 1305
   },
   {
    "nama": "Ortax",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1283
+   "ms": 1256
   },
   {
    "nama": "JDIH Kemenkeu",
    "ok": false,
    "jumlah": 0,
    "error": "fetch failed",
-   "ms": 10478
+   "ms": 10312
   }
  ],
  "items": []
