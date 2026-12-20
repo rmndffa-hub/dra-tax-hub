@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-19T20:52:41.038Z",
+ "diperbarui": "2026-12-20T03:39:15.867Z",
  "jumlah": 0,
  "sumber": [
   {
@@ -7,105 +7,105 @@
    "ok": true,
    "jumlah": 62,
    "error": null,
-   "ms": 392
+   "ms": 427
   },
   {
    "nama": "Google News · Coretax",
    "ok": true,
    "jumlah": 100,
    "error": null,
-   "ms": 367
+   "ms": 508
   },
   {
    "nama": "Google News · DJP",
    "ok": true,
    "jumlah": 99,
    "error": null,
-   "ms": 403
+   "ms": 368
   },
   {
    "nama": "Google News · Insentif pajak",
    "ok": true,
-   "jumlah": 66,
+   "jumlah": 67,
    "error": null,
-   "ms": 351
+   "ms": 361
   },
   {
    "nama": "Google News · Windfall tax",
    "ok": true,
    "jumlah": 2,
    "error": null,
-   "ms": 205
+   "ms": 198
   },
   {
    "nama": "Google News · Pajak karbon",
    "ok": true,
-   "jumlah": 13,
+   "jumlah": 12,
    "error": null,
-   "ms": 287
+   "ms": 310
   },
   {
    "nama": "Google News · Pajak minimum global",
    "ok": true,
    "jumlah": 55,
    "error": null,
-   "ms": 341
+   "ms": 332
   },
   {
    "nama": "Google News · Transfer pricing",
    "ok": true,
    "jumlah": 46,
    "error": null,
-   "ms": 316
+   "ms": 383
   },
   {
    "nama": "Google News · OECD tax (EN)",
    "ok": true,
-   "jumlah": 19,
+   "jumlah": 18,
    "error": null,
-   "ms": 252
+   "ms": 260
   },
   {
    "nama": "DJP — pajak.go.id",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1855
+   "ms": 5822
   },
   {
    "nama": "DDTCNews",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 432
+   "ms": 492
   },
   {
    "nama": "Pajakku",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 2000
+   "ms": 6055
   },
   {
    "nama": "MUC Consulting",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1504
+   "ms": 5517
   },
   {
    "nama": "Ortax",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1262
+   "ms": 1350
   },
   {
    "nama": "JDIH Kemenkeu",
    "ok": false,
    "jumlah": 0,
    "error": "fetch failed",
-   "ms": 10479
+   "ms": 10486
   }
  ],
  "items": []
