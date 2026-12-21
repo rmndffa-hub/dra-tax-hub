@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-21T03:56:23.889Z",
+ "diperbarui": "2026-12-21T14:13:25.246Z",
  "jumlah": 0,
  "sumber": [
   {
@@ -7,105 +7,105 @@
    "ok": true,
    "jumlah": 63,
    "error": null,
-   "ms": 419
+   "ms": 491
   },
   {
    "nama": "Google News · Coretax",
    "ok": true,
    "jumlah": 100,
    "error": null,
-   "ms": 535
+   "ms": 502
   },
   {
    "nama": "Google News · DJP",
    "ok": true,
    "jumlah": 100,
    "error": null,
-   "ms": 483
+   "ms": 506
   },
   {
    "nama": "Google News · Insentif pajak",
    "ok": true,
-   "jumlah": 66,
+   "jumlah": 64,
    "error": null,
-   "ms": 457
+   "ms": 373
   },
   {
    "nama": "Google News · Windfall tax",
    "ok": true,
    "jumlah": 1,
    "error": null,
-   "ms": 289
+   "ms": 247
   },
   {
    "nama": "Google News · Pajak karbon",
    "ok": true,
    "jumlah": 14,
    "error": null,
-   "ms": 754
+   "ms": 319
   },
   {
    "nama": "Google News · Pajak minimum global",
    "ok": true,
-   "jumlah": 53,
+   "jumlah": 54,
    "error": null,
-   "ms": 397
+   "ms": 380
   },
   {
    "nama": "Google News · Transfer pricing",
    "ok": true,
-   "jumlah": 44,
+   "jumlah": 41,
    "error": null,
-   "ms": 435
+   "ms": 321
   },
   {
    "nama": "Google News · OECD tax (EN)",
    "ok": true,
    "jumlah": 19,
    "error": null,
-   "ms": 327
+   "ms": 315
   },
   {
    "nama": "DJP — pajak.go.id",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1416
+   "ms": 1728
   },
   {
    "nama": "DDTCNews",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 507
+   "ms": 479
   },
   {
    "nama": "Pajakku",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1744
+   "ms": 2015
   },
   {
    "nama": "MUC Consulting",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1849
+   "ms": 1392
   },
   {
    "nama": "Ortax",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1361
+   "ms": 1237
   },
   {
    "nama": "JDIH Kemenkeu",
    "ok": false,
    "jumlah": 0,
-   "error": "fetch failed",
-   "ms": 10485
+   "error": "tidak ada item (mungkin bukan umpan RSS)",
+   "ms": 4700
   }
  ],
  "items": []
