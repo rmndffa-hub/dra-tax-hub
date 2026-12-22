@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-22T13:28:51.735Z",
+ "diperbarui": "2026-12-22T22:44:08.412Z",
  "jumlah": 0,
  "sumber": [
   {
@@ -7,98 +7,98 @@
    "ok": true,
    "jumlah": 61,
    "error": null,
-   "ms": 442
+   "ms": 554
   },
   {
    "nama": "Google News · Coretax",
-   "ok": true,
-   "jumlah": 100,
-   "error": null,
-   "ms": 406
+   "ok": false,
+   "jumlah": 0,
+   "error": "tidak ada item (mungkin bukan umpan RSS)",
+   "ms": 4085
   },
   {
    "nama": "Google News · DJP",
-   "ok": true,
-   "jumlah": 100,
-   "error": null,
-   "ms": 393
+   "ok": false,
+   "jumlah": 0,
+   "error": "fetch failed",
+   "ms": 263
   },
   {
    "nama": "Google News · Insentif pajak",
    "ok": true,
-   "jumlah": 63,
+   "jumlah": 62,
    "error": null,
-   "ms": 396
+   "ms": 347
   },
   {
    "nama": "Google News · Windfall tax",
    "ok": true,
    "jumlah": 1,
    "error": null,
-   "ms": 205
+   "ms": 215
   },
   {
    "nama": "Google News · Pajak karbon",
    "ok": true,
    "jumlah": 15,
    "error": null,
-   "ms": 266
+   "ms": 264
   },
   {
    "nama": "Google News · Pajak minimum global",
    "ok": true,
    "jumlah": 56,
    "error": null,
-   "ms": 329
+   "ms": 339
   },
   {
    "nama": "Google News · Transfer pricing",
    "ok": true,
    "jumlah": 41,
    "error": null,
-   "ms": 343
+   "ms": 310
   },
   {
    "nama": "Google News · OECD tax (EN)",
    "ok": true,
    "jumlah": 19,
    "error": null,
-   "ms": 290
+   "ms": 288
   },
   {
    "nama": "DJP — pajak.go.id",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1933
+   "ms": 3359
   },
   {
    "nama": "DDTCNews",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 316
+   "ms": 301
   },
   {
    "nama": "Pajakku",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1948
+   "ms": 3553
   },
   {
    "nama": "MUC Consulting",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1737
+   "ms": 2941
   },
   {
    "nama": "Ortax",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1091
+   "ms": 1052
   },
   {
    "nama": "JDIH Kemenkeu",
