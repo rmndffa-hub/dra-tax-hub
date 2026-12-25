@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-24T22:28:47.128Z",
+ "diperbarui": "2026-12-25T04:38:19.476Z",
  "jumlah": 0,
  "sumber": [
   {
@@ -7,105 +7,105 @@
    "ok": true,
    "jumlah": 61,
    "error": null,
-   "ms": 480
+   "ms": 534
   },
   {
    "nama": "Google News · Coretax",
    "ok": true,
    "jumlah": 100,
    "error": null,
-   "ms": 504
+   "ms": 486
   },
   {
    "nama": "Google News · DJP",
    "ok": true,
-   "jumlah": 96,
+   "jumlah": 92,
    "error": null,
-   "ms": 459
+   "ms": 499
   },
   {
    "nama": "Google News · Insentif pajak",
    "ok": true,
    "jumlah": 61,
    "error": null,
-   "ms": 468
+   "ms": 373
   },
   {
    "nama": "Google News · Windfall tax",
    "ok": true,
    "jumlah": 1,
    "error": null,
-   "ms": 326
+   "ms": 271
   },
   {
    "nama": "Google News · Pajak karbon",
    "ok": true,
    "jumlah": 13,
    "error": null,
-   "ms": 333
+   "ms": 415
   },
   {
    "nama": "Google News · Pajak minimum global",
    "ok": true,
-   "jumlah": 38,
+   "jumlah": 36,
    "error": null,
-   "ms": 356
+   "ms": 341
   },
   {
    "nama": "Google News · Transfer pricing",
    "ok": true,
    "jumlah": 37,
    "error": null,
-   "ms": 456
+   "ms": 486
   },
   {
    "nama": "Google News · OECD tax (EN)",
    "ok": true,
    "jumlah": 17,
    "error": null,
-   "ms": 327
+   "ms": 362
   },
   {
    "nama": "DJP — pajak.go.id",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1340
+   "ms": 1268
   },
   {
    "nama": "DDTCNews",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 3251
+   "ms": 393
   },
   {
    "nama": "Pajakku",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1632
+   "ms": 1743
   },
   {
    "nama": "MUC Consulting",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1504
+   "ms": 1500
   },
   {
    "nama": "Ortax",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1042
+   "ms": 1161
   },
   {
    "nama": "JDIH Kemenkeu",
    "ok": false,
    "jumlah": 0,
    "error": "tidak ada item (mungkin bukan umpan RSS)",
-   "ms": 3991
+   "ms": 5804
   }
  ],
  "items": []
