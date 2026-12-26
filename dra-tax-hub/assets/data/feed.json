@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-26T12:25:32.793Z",
+ "diperbarui": "2026-12-26T21:22:58.863Z",
  "jumlah": 0,
  "sumber": [
   {
@@ -7,105 +7,105 @@
    "ok": true,
    "jumlah": 59,
    "error": null,
-   "ms": 412
+   "ms": 473
   },
   {
    "nama": "Google News · Coretax",
    "ok": true,
    "jumlah": 99,
    "error": null,
-   "ms": 456
+   "ms": 384
   },
   {
    "nama": "Google News · DJP",
    "ok": true,
-   "jumlah": 66,
+   "jumlah": 72,
    "error": null,
-   "ms": 392
+   "ms": 434
   },
   {
    "nama": "Google News · Insentif pajak",
    "ok": true,
    "jumlah": 53,
    "error": null,
-   "ms": 350
+   "ms": 427
   },
   {
    "nama": "Google News · Windfall tax",
    "ok": true,
    "jumlah": 1,
    "error": null,
-   "ms": 299
+   "ms": 219
   },
   {
    "nama": "Google News · Pajak karbon",
    "ok": true,
-   "jumlah": 7,
+   "jumlah": 6,
    "error": null,
-   "ms": 292
+   "ms": 358
   },
   {
    "nama": "Google News · Pajak minimum global",
    "ok": true,
-   "jumlah": 32,
+   "jumlah": 36,
    "error": null,
-   "ms": 316
+   "ms": 371
   },
   {
    "nama": "Google News · Transfer pricing",
    "ok": true,
    "jumlah": 32,
    "error": null,
-   "ms": 298
+   "ms": 286
   },
   {
    "nama": "Google News · OECD tax (EN)",
    "ok": true,
-   "jumlah": 15,
+   "jumlah": 14,
    "error": null,
-   "ms": 293
+   "ms": 309
   },
   {
    "nama": "DJP — pajak.go.id",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 2361
+   "ms": 1627
   },
   {
    "nama": "DDTCNews",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 349
+   "ms": 360
   },
   {
    "nama": "Pajakku",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 3430
+   "ms": 1579
   },
   {
    "nama": "MUC Consulting",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1792
+   "ms": 1244
   },
   {
    "nama": "Ortax",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1268
+   "ms": 1255
   },
   {
    "nama": "JDIH Kemenkeu",
    "ok": false,
    "jumlah": 0,
    "error": "tidak ada item (mungkin bukan umpan RSS)",
-   "ms": 6936
+   "ms": 6550
   }
  ],
  "items": []
