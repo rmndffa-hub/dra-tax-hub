@@ -1,111 +1,111 @@
 {
- "diperbarui": "2026-12-28T04:46:27.227Z",
+ "diperbarui": "2026-12-28T15:34:27.382Z",
  "jumlah": 0,
  "sumber": [
   {
    "nama": "Google News · PMK & aturan pajak",
    "ok": true,
-   "jumlah": 64,
+   "jumlah": 63,
    "error": null,
-   "ms": 391
+   "ms": 513
   },
   {
    "nama": "Google News · Coretax",
    "ok": true,
-   "jumlah": 99,
+   "jumlah": 98,
    "error": null,
-   "ms": 431
+   "ms": 484
   },
   {
    "nama": "Google News · DJP",
    "ok": true,
-   "jumlah": 55,
+   "jumlah": 56,
    "error": null,
-   "ms": 405
+   "ms": 394
   },
   {
    "nama": "Google News · Insentif pajak",
-   "ok": false,
-   "jumlah": 0,
-   "error": "HTTP 429",
-   "ms": 416
+   "ok": true,
+   "jumlah": 52,
+   "error": null,
+   "ms": 363
   },
   {
    "nama": "Google News · Windfall tax",
    "ok": true,
    "jumlah": 1,
    "error": null,
-   "ms": 199
+   "ms": 228
   },
   {
    "nama": "Google News · Pajak karbon",
    "ok": true,
    "jumlah": 6,
    "error": null,
-   "ms": 261
+   "ms": 276
   },
   {
    "nama": "Google News · Pajak minimum global",
    "ok": true,
-   "jumlah": 36,
+   "jumlah": 37,
    "error": null,
-   "ms": 316
+   "ms": 329
   },
   {
    "nama": "Google News · Transfer pricing",
    "ok": true,
-   "jumlah": 31,
+   "jumlah": 30,
    "error": null,
-   "ms": 345
+   "ms": 382
   },
   {
    "nama": "Google News · OECD tax (EN)",
    "ok": true,
-   "jumlah": 12,
+   "jumlah": 13,
    "error": null,
-   "ms": 259
+   "ms": 275
   },
   {
    "nama": "DJP — pajak.go.id",
    "ok": false,
    "jumlah": 0,
    "error": "fetch failed",
-   "ms": 10483
+   "ms": 10488
   },
   {
    "nama": "DDTCNews",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 474
+   "ms": 447
   },
   {
    "nama": "Pajakku",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1810
+   "ms": 1830
   },
   {
    "nama": "MUC Consulting",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1835
+   "ms": 1596
   },
   {
    "nama": "Ortax",
    "ok": false,
    "jumlah": 0,
    "error": "HTTP 404",
-   "ms": 1337
+   "ms": 1209
   },
   {
    "nama": "JDIH Kemenkeu",
    "ok": false,
    "jumlah": 0,
    "error": "tidak ada item (mungkin bukan umpan RSS)",
-   "ms": 10001
+   "ms": 5339
   }
  ],
  "items": []
